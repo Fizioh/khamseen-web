@@ -60,7 +60,7 @@ Khamseen's research direction complements, but does not replace, the existing Kh
 | Programme | Research scope |
 |---|---|
 | ATLAS | Geospatial intelligence, geodesy, GeoAI and spatial algorithms |
-| ORBIT | Satellite systems, orbital dynamics, coverage and network simulation |
+| NEOS | Satellite systems, orbital dynamics, coverage and network simulation |
 | MARK | Robotics, embedded systems and autonomous physical prototypes |
 | GRAVIS | Gravity, computational physics and physical simulation |
 | QUANTA | Quantum computing and simulation |
