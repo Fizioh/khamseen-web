@@ -64,15 +64,15 @@ Khamseen's research direction complements, but does not replace, the existing Kh
 | MARK | Robotics, embedded systems and autonomous physical prototypes |
 | GRAVIS | Gravity, computational physics and physical simulation |
 | QUANTA | Quantum computing and simulation |
-| HIYAL | Agent orchestration, distributed intelligence and scientific workflow verification |
+| EOLE | Agent orchestration, distributed intelligence and scientific workflow verification |
 
-**HIYAL (حيل)** takes inspiration from the ninth-century *Kitāb al-Ḥiyal* (Book of Ingenious Devices) by the Banū Mūsā. Its research scope includes task scheduling, communication, memory, planning, verification, resource budgets and human approval gates. It is not a renaming of the existing Khamseen OS runtime. MARK is reserved for robotics and physical prototypes.
+**EOLE** is the agent orchestration research programme. Its research scope includes task scheduling, communication, memory, planning, verification, resource budgets and human approval gates. It is not a renaming of the existing Khamseen OS runtime. MARK is reserved for robotics and physical prototypes.
 
 ### Website evolution
 
 - Preserve the existing Khamseen OS narrative and distinguish it from the exploratory lab.
 - Introduce a structured six-programme catalogue with honest research status, scope and evidence links when available.
-- Use the existing design system and data-driven components; show HIYAL as a cross-cutting orchestration research track without claiming integrations are implemented.
+- Use the existing design system and data-driven components; show EOLE as a cross-cutting orchestration research track without claiming integrations are implemented.
 - Keep simulations explicitly labelled; publish only reproducible results and authorized datasets. Programme names are working identifiers pending trademark/package checks.
 
 ## Local setup
