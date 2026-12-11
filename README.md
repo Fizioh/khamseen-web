@@ -55,7 +55,7 @@ src/
 
 ## Khamseen Deep Tech Lab — research portfolio
 
-Khamseen's research direction complements, but does not replace, the existing Khamseen OS product. These six named programmes are planned research tracks, not claims of shipped products.
+Khamseen's research direction complements, but does not replace, the existing Khamseen OS product. These seven named programmes are planned research tracks, not claims of shipped products.
 
 | Programme | Research scope |
 |---|---|
@@ -65,13 +65,16 @@ Khamseen's research direction complements, but does not replace, the existing Kh
 | GRAVIS | Gravity, computational physics and physical simulation |
 | QUANTA | Quantum computing and simulation |
 | EOLE | Agent orchestration, distributed intelligence and scientific workflow verification |
+| BIOS | Computational biology, biomimicry, swarm intelligence, biological navigation and neuromorphic systems |
 
 **EOLE** is the agent orchestration research programme. Its research scope includes task scheduling, communication, memory, planning, verification, resource budgets and human approval gates. It is not a renaming of the existing Khamseen OS runtime. MARK is reserved for robotics and physical prototypes.
+
+**BIOS — Computational Biology & Bio-Inspired Systems** starts with software-only experiments: BIOS-01 ant colony optimisation on spatial graphs; BIOS-02 insect-inspired navigation; BIOS-03 swarm simulation; BIOS-04 ecosystem mapping; BIOS-05 bio-inspired GNSS-denied navigation; BIOS-06 simulated neuromorphic robotics. BIOS connects to ATLAS (spatial optimisation and ecology), NEOS (Earth observation), MARK (navigation and robotics), GRAVIS (biophysics), QUANTA (long-term quantum biology literature review), and EOLE (swarm coordination). Initial work uses reproducible simulations and authorised open data, not wet-lab or clinical research. BIOS-01 is a proposed first experiment; existing P01–P06 milestones are unchanged.
 
 ### Website evolution
 
 - Preserve the existing Khamseen OS narrative and distinguish it from the exploratory lab.
-- Introduce a structured six-programme catalogue with honest research status, scope and evidence links when available.
+- Introduce a structured seven-programme catalogue with honest research status, scope and evidence links when available.
 - Use the existing design system and data-driven components; show EOLE as a cross-cutting orchestration research track without claiming integrations are implemented.
 - Keep simulations explicitly labelled; publish only reproducible results and authorized datasets. Programme names are working identifiers pending trademark/package checks.
 
